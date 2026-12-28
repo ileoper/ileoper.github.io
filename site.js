@@ -93,7 +93,6 @@ const root = document.documentElement;
 const theme = document.querySelector('#theme');
 const languages = document.querySelectorAll('.language button');
 const nav = document.querySelector('nav');
-const channel = document.querySelectorAll('.socials a')[1];
 const links = Array.from(nav.querySelectorAll('a'));
 const sections = links.map(a => document.querySelector(a.hash));
 const header = document.querySelector('header');
@@ -119,7 +118,6 @@ function setLanguage(lang) {
   document.querySelector('.language').setAttribute('aria-label', en ? 'Language' : 'Выбор языка');
   document.querySelector('.socials').setAttribute('aria-label', en ? 'Social links' : 'Социальные сети');
   nav.setAttribute('aria-label', en ? 'Sections' : 'Разделы');
-  channel.setAttribute('aria-label', en ? 'Telegram Channel' : 'Телеграм-канал');
   languages.forEach(button => button.setAttribute('aria-pressed', String(button.lang === lang)));
   updateThemeLabel();
 }
